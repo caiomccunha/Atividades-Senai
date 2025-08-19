@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Cadastro de Usuários</title>
+    </head>
+    <body>
+        <form class="formUsuario" onsubmit="adicionar()">
+
+        <div class="formUsuario">
+            <label for="nome">Nome</label>
+            <input type="text" name="nome" id='nome'>
+        </div>
+        <div class="formUsuario">
+            <label for="email">Email</label>
+            <input type="email" name ="email" id='email'>
+        </div>
+        <div class="formUsuario">
+            <button type="submit">Adicionar</button>
+        </div>
+        
+        </form>
+     
+    </body>
+
+    <table>
+        <tr>
+            <td class="px-4 py-2">ID</td>
+            <td class="px-4 py-2">nome</td>
+            <td class="px-4 py-2">email</td>
+        </tr>
+    </table>
+    <tbody id="tabelaUsuarios">
+
+    </tbody>
+
+    <script src="/saep/assents/JS/usuario.js"></script>
+    <!--<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>!-->
+</html>
